@@ -11,7 +11,7 @@ Total: 1903 hrs 37 mins
 
 💬 Languages
 Typescript   708 hrs 1 mins  █████████░░░░░░░░░░░░░░░░   37.2 %
-Markdown    346 hrs 54 mins  █████░░░░░░░░░░░░░░░░░░░░   18.2 %
+Markdown    346 hrs 55 mins  █████░░░░░░░░░░░░░░░░░░░░   18.2 %
 TSX         172 hrs 15 mins  ██░░░░░░░░░░░░░░░░░░░░░░░    9.1 %
 Bash         68 hrs 17 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    3.6 %
 Javascript   41 hrs 45 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
