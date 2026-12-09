@@ -7,20 +7,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total: 1913 hrs 21 mins
+Total: 1917 hrs 8 mins
 
 💬 Languages
-Typescript   711 hrs 8 mins  █████████░░░░░░░░░░░░░░░░   37.2 %
-Markdown    349 hrs 42 mins  █████░░░░░░░░░░░░░░░░░░░░   18.3 %
-TSX         172 hrs 38 mins  ██░░░░░░░░░░░░░░░░░░░░░░░    9.0 %
-Bash         68 hrs 49 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    3.6 %
-Javascript   42 hrs 26 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
-Python       39 hrs 47 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.1 %
+Typescript   712 hrs 6 mins  █████████░░░░░░░░░░░░░░░░   37.2 %
+Markdown     351 hrs 2 mins  █████░░░░░░░░░░░░░░░░░░░░   18.3 %
+TSX         173 hrs 11 mins  ██░░░░░░░░░░░░░░░░░░░░░░░    9.0 %
+Bash         68 hrs 54 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    3.6 %
+Javascript   42 hrs 32 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
+Python       39 hrs 59 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.1 %
 
 🛠️ Editors
-Claude code  1393 hrs 24 mins  ██████████████████░░░░░░░   72.8 %
-Cursor        313 hrs 19 mins  ████░░░░░░░░░░░░░░░░░░░░░   16.4 %
-Claude        198 hrs 20 mins  ███░░░░░░░░░░░░░░░░░░░░░░   10.4 %
+Claude code  1393 hrs 24 mins  ██████████████████░░░░░░░   72.7 %
+Cursor        313 hrs 19 mins  ████░░░░░░░░░░░░░░░░░░░░░   16.3 %
+Claude         202 hrs 7 mins  ███░░░░░░░░░░░░░░░░░░░░░░   10.5 %
 Zcode           7 hrs 57 mins  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.4 %
 ```
 
