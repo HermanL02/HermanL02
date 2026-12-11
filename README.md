@@ -2,7 +2,20 @@
 
 [![wakatime](https://wakatime.com/badge/user/de28d07d-216c-456d-89aa-5f4a5954eda3.svg)](https://wakatime.com/@de28d07d-216c-456d-89aa-5f4a5954eda3) [![wakapi](https://codetime.hermanyiqunliang.com/api/badge/HermanL02/interval:any?label=wakapi)](https://codetime.hermanyiqunliang.com)
 
-### ⏱️ Coding activity (all time)
+*Platform Engineer @ Suitely*
+
+Software Developer & Platform Engineer in travel & hospitality, finance and health. Full stack end to end: from Devtron + Kubernetes to NestJS, Next.js and Electron development.
+
+> "Kindness always come back in the ways we don't expect."
+> — Herman
+
+### Contact
+- **Website**: [https://hermanyiqunliang.com](https://hermanyiqunliang.com)
+- **Email**: Hermanyiqunliang@gmail.com
+- **LinkedIn**: [Profile](https://www.linkedin.com/in/liang-yiqun/)
+- **Location**: Greater Halifax Metropolitan Area
+
+### Coding activity (all time)
 
 <!--START_SECTION:waka-->
 
@@ -26,171 +39,180 @@ Zcode           7 hrs 57 mins  ░░░░░░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
-*Full Stack Developer*
-
-> "Kindness always come back in the ways we don't expect."
-> — Herman
-
-### Contact
-- **Website**: [https://hermanyiqunliang.com](https://hermanyiqunliang.com)
-- **Email**: Hermanyiqunliang@gmail.com
-- **LinkedIn**: [Profile](https://www.linkedin.com/in/liang-yiqun/)
-- **Address**: 805-16 Rooksview Lane, Bedford, Nova Scotia
-
 ## Table of Contents
 
-- [🔭 What I'm working on](#-what-i-m-working-on)
-- [🌱 Currently learning](#-currently-learning)
-- [💼 Experience Highlights](#-experience-highlights)
-- [📚 Education](#-education)
-- [🧰 Tech Stack](#-tech-stack)
-- [✨ Fun Facts](#-fun-facts)
-- [🕰️ My Tech Journey](#-my-tech-journey)
-- [💼 Projects](#-projects)
+- [What I'm working on](#what-i-m-working-on)
+- [Experience](#experience)
+- [Education](#education)
+- [Certifications](#certifications)
+- [Tech Stack](#tech-stack)
+- [Currently learning](#currently-learning)
+- [Fun Facts](#fun-facts)
+- [My Tech Journey](#my-tech-journey)
+- [Projects](#projects)
 
 
-## 🔭 What I'm working on
+## What I'm working on
 
-- 🧠 Building **AI-assisted coding tools**
-- 🧪 Creating reliable **DevOps pipelines** for secure delivery
-- 🌍 Developing **decentralized apps**
-
-
-## 🌱 Currently learning
-
-- 🛠️ **Rust** for blazing-fast backend systems
-- ☁️ Cloud-native DevOps with **Docker** + **Kubernetes**
-- 🔐 Security engineering for scalable systems
+- Building and maintaining **Suitely's** OTA booking platform and hotel management platform as founding engineer
+- Integrating hospitality partners (DerbySoft, Hostex, Mews, Airbnb, Nuitee, Houfy), with Rategain and Hotelbeds next
+- Designing event-driven backend services on **GCP Pub/Sub**: APIs, sync services, automation and data pipelines
+- Operating infrastructure on **GKE** with Devtron and ArgoCD, monitored with BetterStack, Sentry and Checkly
+- Building **KitchenCheck.ca**, a Canada-wide platform for restaurant health inspection records
 
 
-## 💼 Experience Highlights
+## Experience
 
-### 🌟 Self Employed
-*May 2025 - Present*
+### **Suitely** - Software Engineer
+*Jul 2025 - Present*
 
-Building cross-border Administrative Order Management System for GSuite Properties
+Founding engineer for StaySuitely's OTA and hotel management platforms, owning architecture, development and deployment end to end in a small team.
 
-- Building cross-border Administrative Order Management System for GSuite (Toronto) Properties
-- Extension to the Hostex API with PMS Design for Business Workflow
-- Achieved 83.67% Jest Test Coverage with end-to-end Testing using Playwright
+- Built and maintain the core OTA booking platform and hotel management platform from zero.
+- Integrated hospitality partners (DerbySoft, Hostex, Mews, Airbnb, Nuitee, Houfy) for availability, rates, inventory and booking flows; Stripe for payments.
+- Designed event-driven backend services on GCP Pub/Sub: APIs, sync services, automation and data pipelines.
+- Operate infrastructure on GKE with Devtron and ArgoCD; monitoring via BetterStack, Sentry and Checkly.
+- Diagnosed a silent Pub/Sub stall caused by an HTTP/2 concurrent-stream cap ([published write-up](https://www.hermanyiqunliang.com/blog/pubsub-maxstreams-http2-stall)).
+- Delivered the DerbySoft integration that brought a 16-property hotel group live on the platform.
 
-**Technologies**: `Next.js` `MongoDB` `Supabase`
+**Technologies**: `TypeScript` `NestJS` `Next.js` `React` `Redis Streams` `MongoDB` `Clerk` `Resend` `GKE` `Devtron` `ArgoCD`
 
 ---
 
-### 🤖 **TRIBE Inc** (Prometheus Swarm) - Founding AI Engineer
+### **Nova Scotia Health Authority** - EHR Go-Live Support Consultant
+*Feb 2026 - Nov 2026*
+
+Contract supporting Nova Scotia Health's provincial EHR (Cerner PowerChart) rollout across two go-live waves: May - June 2026 and Nov 2026.
+
+- Supported and trained clinicians at the Halifax Infirmary, Cape Breton area and remote blood collection sites.
+- Troubleshot live clinical workflow issues and escalated system defects to technical teams to keep care uninterrupted.
+
+**Technologies**: `Cerner PowerChart`
+
+---
+
+### **Koii** - R&D Developer
+*Jan 2025 - Jul 2025*
+
+Led R&D on Koii Network's decentralized compute and AI initiatives, taking features from prototype to production.
+
+- Drove architecture and delivery for Koii Node, a cross-platform Electron app, and its Node.js decentralized task framework.
+- Led prototyping of a Python multi-agent AI system using function calling.
+- Owned backend integration with Solana smart contracts and built Rust programs.
+- Owned release infrastructure: Docker images, Kubernetes CI/CD and NPM package publishing.
+
+**Technologies**: `TypeScript` `Node.js` `Electron` `Rust` `Solana` `Python` `Docker` `Kubernetes`
+
+---
+
+### **Koii** - Software Developer
+*Mar 2024 - Jan 2025*
+
+Full-stack developer across Koii Network's web, desktop and browser products.
+
+- Developed features for Koii Node, a cross-platform Electron app.
+- Built Node.js decentralized tasks running on the Koii network.
+- Built high-concurrency Next.js websites.
+- Maintained a React/Redux Chrome extension.
+- Wrote and maintained Markdown developer docs.
+
+**Technologies**: `TypeScript` `Node.js` `Electron` `Next.js` `React` `Redux`
+
+---
+
+### **tribecode** - Software Developer (Koii/AI)
 *Apr 2025 - Jun 2025*
 
-Core team member developing workflow-based decentralized AI tools
+Built decentralized AI tooling for Koii Network.
 
-- Developed workflow based decentralized AI tool
-- Implemented Langchain and embeddings/RAG solutions
+- Developed a workflow-based decentralized AI tool.
+- Implemented retrieval-augmented generation (RAG) pipelines with LangChain and embeddings.
 
-**Technologies**: `AI` `Langchain` `RAG` `Blockchain`
-
----
-
-### 🪙 **Koii Network** - R&D Developer
-*Mar 2024 - Jun 2025*
-
-Research and Development + Software Development roles in blockchain ecosystem
-
-- Contributed to cross-platform Electron application (Koii Node)
-- Developed Node.js based decentralized tasks and Python multi-AI agent programs
-- Created Rust based programs and maintained NPM packages
-- Updated React/Redux based Chrome Extension
-- Built Next.js websites for high concurrent scenarios
-- Applied DevOps/CI/CD with Kubernetes and managed Docker images
-
-**Technologies**: `Rust` `Solana` `Node.js` `Python` `React` `Next.js` `K8s`
+**Technologies**: `LangChain` `Embeddings` `RAG`
 
 ---
 
-### 🏗️ **Shenyang Ailemeng Construction Group** - Full-stack Developer
-*May 2023 - Feb 2025*
-
-Led talent management system development and coordination role
-
-- Built comprehensive WeChat HR mini-program for 300+ employees
-- Implemented frontend using WXML, WXSS, and Next.js with 10+ pages
-- Designed MongoDB database schema and backend with Tencent's serverless architecture
-- Achieved 92% unit test coverage using Jest and TDD approach
-- Coordinated interior design projects in Toronto as company representative
-
-**Technologies**: `WeChat` `Next.js` `MongoDB` `Serverless` `Jest`
-
----
-
-### 🚗 **1 Way Technologies Inc** (Wewoo) - Software Developer
+### **1 Way Technologies Inc** - Software Engineer
 *Feb 2024 - May 2024*
 
-Internship developing Flutter-based transportation applications
+Developed a ride-hailing (taxi) app across mobile and backend.
 
-- Developed and enhanced Flutter/NestJS/GraphQL based Taxi app
-- Created efficient manual CI/CD process to optimize costs
+- Developed features based on the existing app with Flutter, NestJS and GraphQL.
+- Built a more efficient CI/CD process that reduced deployment costs.
 
-**Technologies**: `Flutter` `NestJS` `GraphQL` `MySQL` `Firebase`
+**Technologies**: `Flutter` `NestJS` `GraphQL` `MySQL`
 
 ---
 
-### 📚 **Programming Tutor** (Self-employed)
+### **ALM Construction Group** - Full Stack Developer
+*May 2023 - May 2024*
+
+Designed and delivered a talent management system (WeChat Mini Program plus web admin) end to end.
+
+- Gathered requirements with the client team, wrote user stories and designed the UI/UX.
+- Built 10+ pages (admin portal, employee profiles, onboarding/offboarding) with WXML/WXSS and Next.js.
+- Designed the MongoDB schema and a Tencent Cloud serverless backend with CRUD and user authorization.
+- Reached 92% unit test coverage with Jest and system-tested complete user workflows.
+- Deployed on Tencent serverless and added logging to monitor function health.
+- Worked in Agile/Scrum with TDD and tracked issues in Jira.
+
+**Technologies**: `Next.js` `WXML/WXSS` `MongoDB` `Tencent Cloud Serverless` `Jest` `Jira`
+
+---
+
+### **Self-employed** - Tutor (Programming & Computer Science)
 *May 2022 - Aug 2022*
 
-Personalized Python tutoring with exceptional student outcomes
+Python tutor for a Western University student.
 
-- Provided comprehensive Python tutoring covering OOP, Data Structures, and more
-- Adapted teaching approach to individual learning needs
-- Helped student improve from 65% midterm to 94% final exam
+- Taught OOP, data structures, control flow, error handling and file I/O.
+- Adapted teaching to the student's learning needs.
+- Helped raise the student's grade from 65% on the midterm to 94% on the final.
 
-**Technologies**: `Python` `Education` `Mentoring`
+**Technologies**: `Python`
 
 ---
 
-### 💻 **Shenyang Viken IT Co. Ltd.** - Full-stack Developer
-*Nov 2021 - Dec 2021*
+### **ALM Construction Group** - Frontend Developer (Internship)
+*Jun 2020 - Aug 2020*
 
-Internship developing enterprise-level platform solutions
+Helped develop a WeChat Mini Program presenting the company profile.
 
-- Participated in developing 'Smart Union' platform for high concurrency
-- Worked with Java, SpringBoot, RPC frameworks
-- Used front-end technologies like Layui and jQuery
-
-**Technologies**: `Java` `SpringBoot` `RPC` `jQuery` `Layui`
+**Technologies**: `WeChat Mini Program`
 
 ---
 
 
 
-## 📚 Education
+## Education
 
 ### MSc Computer Science, **University of Warwick**
 *Sep 2023 - Dec 2024*
 
-Under the supervision of Professor of Security Engineering, Prof. Feng Hao; Proposed and implemented RSA/AES based E2EE communication for WeChat.
-- Supervised by Prof. Feng Hao (Security Engineering)
-- Proposed and implemented RSA/AES based E2EE communication for WeChat
+Grade: Merit. Supervised by Prof. Feng Hao, Professor of Security Engineering.
+- Proposed and implemented E2EE communication for WeChat
 
 **Skills:** Security Engineering, Cryptography, End-to-End Encryption
 
 ---
 
-### BSc Computer Science, **Dalhousie University**
+### Bachelor of Computer Science, **Dalhousie University**
 *Sep 2019 - May 2023*
 
-Specialized in Communication Technology and Cybersecurity with Certificate. Grade: 3.76/4.3 Distinction.
+Grade: 3.76/4.3, Distinction.
 - Specialized in Communication Technology and Cybersecurity with Certificate
-- Grade: 3.76/4.3 Distinction
+- Sexton Scholar, 2019-2022
+- Dalhousie In-Course Scholarship, 2021
 
 **Skills:** Machine Learning, React.js, Express.js, Front-End Development, SQL, Next.js, Java, Web Framework, Material-UI, Algorithms, Microsoft Excel, MongoDB, Git, Linux, AngularJS
 
 ---
 
-### Exchange Student, Electrical Engineering, **City University of Hong Kong**
+### Electrical Engineering Exchange Student, **City University of Hong Kong**
 *Jan 2022 - Jun 2022*
 
-Focused on developing skills in Data Science and Electrical Engineering; Received First runner-up in CityHack 2022 as an exchange student.
-- CityHack 2022 First Runner-up
-- Focused on Data Science and Electrical Engineering
+Focused on Data Science and Electrical Engineering.
+- First Runner-up, CityHack 2022
 
 **Skills:** Web Crawling, MySQL, LaTeX, Front-End Development, Python, HTML, Java, Microsoft Excel, Overleaf, PHP, CSS
 
@@ -199,51 +221,64 @@ Focused on developing skills in Data Science and Electrical Engineering; Receive
 ### High School Diploma, **Shenyang No.2 High School Sino-Canadian Program**
 *Sep 2016 - Jun 2019*
 
-Studied under Nova Scotia's education curriculum and was taught by certified Nova Scotian & international teachers.
-- Studied under Nova Scotia's education curriculum
-- Taught by certified Nova Scotian & international teachers
-
-**Skills:** English, Mathematics, Science, International Curriculum
+Studied under Nova Scotia's education curriculum, taught by certified Nova Scotian and international teachers.
 
 ---
 
 
 
-## 🧰 Tech Stack
+## Certifications
+
+- **HashiCorp Certified: Terraform Associate (004)** - HashiCorp, Feb 2026
+- **NYU Startup Accelerator Program** - NYU Leslie Entrepreneurial Institute, Jan 2026
+- **IELTS General Training 7.5** - IELTS Official, Jun 2025
+- **Microsoft Certified: Azure Fundamentals** - Microsoft, Dec 2023
+- **Frontend Developer (React)** - HackerRank, Nov 2023
+- **First Runner-up, CityHack 2022** - City University of Hong Kong, Jan 2022
+
+
+## Tech Stack
 
 ### Languages
 
-`JavaScript` `Python` `Go` `Dart` `Java`
+`TypeScript` `JavaScript` `Python` `Rust` `Dart` `Java`
 
 ### Frontend
 
-`React` `Flutter` `Tailwind CSS`
+`Next.js` `React` `Redux` `Electron` `Flutter` `Tailwind CSS`
 
 ### Backend
 
-`Node.js` `Nest.js` `GraphQL` `REST`
+`NestJS` `Node.js` `TypeORM` `GraphQL` `REST` `GCP Pub/Sub` `Redis Streams`
 
-### DevOps
+### Infrastructure
 
-`Docker` `Kubernetes` `GitLab CI/CD` `AWS` `Azure`
+`Kubernetes (GKE)` `Devtron` `ArgoCD` `Docker` `Terraform` `AWS` `Azure`
 
 ### Database
 
-`MongoDB` `MySQL`
+`MongoDB` `PostgreSQL` `PostGIS` `MySQL` `Redis`
 
-### Testing
+### Monitoring & Testing
 
-`Jest` `Postman`
-
-
-## ✨ Fun Facts
-
-- 💬 Fluent in Mandarin & English
-- 🕹️ Gamer at heart: Valorant
-- 🔍 Obsessed with debugging & clean code
+`BetterStack` `Sentry` `Checkly` `Jest`
 
 
-## 🕰️ My Tech Journey
+## Currently learning
+
+- **Rust** for blazing-fast backend systems
+- Cloud-native DevOps with **Docker** + **Kubernetes**
+- Security engineering for scalable systems
+
+
+## Fun Facts
+
+- Native Chinese speaker, full professional proficiency in English
+- Gamer at heart: Valorant
+- Obsessed with debugging & clean code
+
+
+## My Tech Journey
 
 ### 2002
 
@@ -274,7 +309,7 @@ MSc in Computer Science, **University of Warwick**
 
 ### Dec 2023
 
-Retrieved Azure Cloud Certificate
+**Microsoft Certified: Azure Fundamentals**
 
 ### Feb 2024
 
@@ -291,11 +326,129 @@ Released
 
 Built my first **Rust + Solana/Koii decentralized app**
 
+### Jul 2025
 
-**...The journey continues. 🚀**
+Joined **Suitely** as founding engineer
+
+### Feb 2026
+
+**HashiCorp Certified: Terraform Associate**
+
+### Oct 2026
+
+Started **KitchenCheck.ca**
 
 
-## 💼 Projects
+The journey continues.
+
+
+## Projects
+
+### KitchenCheck.ca
+
+A Canada-wide platform for restaurant health inspection records.
+
+- Built data collectors that pull public inspection records into PostgreSQL (PostGIS).
+- NestJS + TypeORM API deployed as separate api and worker roles from a single codebase.
+- Next.js website available in six languages, reading from the API.
+
+**Technologies**: `NestJS` `Next.js` `TypeORM` `PostgreSQL` `PostGIS`
+
+**Links**: [Live Demo](https://kitchencheck.ca)
+
+---
+
+### Authkeep
+
+Self-hostable tool for keeping authenticator (TOTP) codes in one place: load secrets once, then read live codes from an API or a web dashboard.
+
+- REST API built with NestJS, TypeORM and PostgreSQL, protected by an API key.
+- Next.js dashboard with password login that calls the API server-side.
+- Monorepo with separate api and web apps.
+
+**Technologies**: `NestJS` `Next.js` `TypeORM` `PostgreSQL`
+
+**Links**: [Repository](https://github.com/HermanL02/authkeep)
+
+---
+
+### IRCC Tracker
+
+Open-source (MIT) tool that automatically tracks Canadian immigration application status.
+
+- Signs in to a Government of Canada account (GCKey, including 2FA), checks the application on a schedule, and emails what changed: new history entries, milestones and status updates.
+- Supports PR, Express Entry, PNP, citizenship and work/study permit applications.
+- Built in TypeScript and designed to be self-hosted.
+
+**Technologies**: `TypeScript` `Automation`
+
+**Links**: [Repository](https://github.com/HermanL02/ircc-tracker)
+
+---
+
+### Nova Scotia Power Outage Tracker
+
+Service that monitors Nova Scotia Power outage data and sends outage alerts to Discord channels.
+
+- Retrieves outage information on a schedule and posts alerts to Discord, so communities can follow outages without checking the outage map.
+- Packaged with Docker Compose for one-command deployment on any server.
+
+**Technologies**: `Docker` `Discord`
+
+**Links**: [Repository](https://github.com/HermanL02/NovaScotiaPower-Outage-Tracker)
+
+---
+
+### LiveSplitBoard
+
+Web app for tracking shared apartment expenses with roommates, built on top of the Splitwise API.
+
+- Interactive, color-coded bar chart of each group member's balance, with a group selector to switch between groups.
+- Fetches live data from the Splitwise API and broadcasts a message to Discord whenever a new expense is created.
+- Responsive, mobile-friendly UI built with Next.js, React, TypeScript, Tailwind CSS and Recharts.
+
+**Technologies**: `Next.js` `React` `TypeScript` `Tailwind CSS` `Recharts`
+
+**Links**: [Repository](https://github.com/HermanL02/LiveSplitBoard) • [Live Demo](https://live-split-board.vercel.app)
+
+---
+
+### HR Management Project
+
+Talent management system for ALM Construction Group: a WeChat Mini Program plus web admin.
+
+
+**Technologies**: `Next.js` `WeChat Mini Program` `Cloud Computing`
+
+**Links**: [Repository](https://github.com/HermanL02/ALM-Group-HR-Management)
+
+---
+
+### StockVision
+
+Web application for simulated stock portfolio management, letting users track investments and execute transactions. Dalhousie University group project.
+
+- Built with React, Next.js, Material-UI and MongoDB, with Framer Motion and Tailwind CSS for transitions and a responsive grid layout.
+- Deployed CI/CD pipelines using Vercel, with automatic builds and deployments on every commit to the main branch.
+- Designed RESTful APIs to let website users interact with backend data.
+- Improved performance through code splitting, lazy loading, Next.js image compression and refined database queries.
+
+**Technologies**: `Next.js` `React` `Material-UI` `MongoDB`
+
+**Links**: [Repository](https://github.com/HermanL02/Dalhousie-CSCI4177-StockVision) • [Live Demo](https://csci4177-group19-project-2.vercel.app)
+
+---
+
+### Shenzhen COVID-19 Quarantine Slot Auto-Booking
+
+Tampermonkey script created during COVID-19 to book quarantine slots at Shenzhen health stations automatically. 16 stars.
+
+
+**Technologies**: `JavaScript` `Selenium`
+
+**Links**: [Repository](https://github.com/HermanL02/ShenzhenHealthStation-AutoReserve)
+
+---
 
 ### Portfolio
 
@@ -334,21 +487,7 @@ The Namespace Wrapper is a crucial utility package designed to simplify task nod
 
 **Technologies**: `TypeScript`
 
-**Links**: [Repository](https://github.com/koii-network/namespace-wrapper) • [Live Demo](undefined)
-
----
-
-### Live Split Board
-
-LiveSplitBoard is a Next.js application that simplifies tracking apartment expenses among roommates and automatically sends updates to Discord when a new expense is created.
-
-- Real-time expense tracking for shared living arrangements
-- Integration with Discord for seamless communication and updates
-- Built using TypeScript for type safety and improved code quality
-
-**Technologies**: `Next.js` `React` `Node.js` `Vercel` `Tailwind CSS` `TypeScript` `JavaScript` `Discord API`
-
-**Links**: [Repository](https://github.com/HermanL02/LiveSplitBoard) • [Live Demo](https://live-split-board.vercel.app)
+**Links**: [Repository](https://github.com/koii-network/namespace-wrapper)
 
 ---
 
@@ -377,7 +516,7 @@ Koii Task Funder Express is a JavaScript repository created in 2024 for a task f
 
 **Technologies**: `JavaScript` `Solana` `Decentralization` `Express`
 
-**Links**: [Repository](https://github.com/HermanL02/Koii-Task-Funder-Express) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/HermanL02/Koii-Task-Funder-Express)
 
 ---
 
@@ -390,7 +529,7 @@ The Task Template is dedicated to enhancing access to decentralized technology t
 
 **Technologies**: `JavaScript` `Solana`
 
-**Links**: [Repository](https://github.com/koii-network/task-template) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/task-template)
 
 ---
 
@@ -402,7 +541,7 @@ Koii Blog serves as a template for designing and styling blog websites.
 
 **Technologies**: `Ruby` `CSS` `Markdown`
 
-**Links**: [Repository](https://github.com/koii-network/blog) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/blog)
 
 ---
 
@@ -429,7 +568,7 @@ The Create Task CLI allows users to manage the on-chain and off-chain tasks seam
 
 **Technologies**: `TypeScript` `Node.js` `CLI`
 
-**Links**: [Repository](https://github.com/koii-network/create-task-cli) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/create-task-cli)
 
 ---
 
@@ -442,7 +581,7 @@ Orca Task Example is a TypeScript repository showcasing an example task implemen
 
 **Technologies**: `TypeScript` `Decentralization`
 
-**Links**: [Repository](https://github.com/koii-network/orca-task-example) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/orca-task-example)
 
 ---
 
@@ -456,7 +595,7 @@ The VPS Node Setup is a collection of shell scripts designed to streamline the s
 
 **Technologies**: `Shell`
 
-**Links**: [Repository](https://github.com/koii-network/vps-node-setup) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/vps-node-setup)
 
 ---
 
@@ -470,7 +609,7 @@ EZsandbox is a comprehensive platform that serves as the ideal starting point fo
 
 **Technologies**: `JavaScript` `Decentralization` `Markdown`
 
-**Links**: [Repository](https://github.com/koii-network/ezsandbox) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/ezsandbox)
 
 ---
 
@@ -485,7 +624,7 @@ Builder-247 is a Python project created in 2025 with a focus on streamlining the
 
 **Technologies**: `Python` `AI` `Decentralization` `RAG` `LLM`
 
-**Links**: [Repository](https://github.com/koii-network/builder-247) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/builder-247)
 
 ---
 
@@ -498,7 +637,7 @@ The Orca Task Template contains a JavaScript project template for creating and m
 
 **Technologies**: `JavaScript` `Decentralization` `Docker` `Podman` `Python`
 
-**Links**: [Repository](https://github.com/koii-network/orca-task-template) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/orca-task-template)
 
 ---
 
@@ -511,7 +650,7 @@ Koii Decentralized Task
 
 **Technologies**: `JavaScript` `Decentralization` `Web Scraping`
 
-**Links**: [Repository](https://github.com/koii-network/task-X) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/task-X)
 
 ---
 
@@ -523,7 +662,7 @@ Koii Decentralized Task
 
 **Technologies**: `JavaScript` `TypeScript` `Blockchain` `Decentralization`
 
-**Links**: [Repository](https://github.com/koii-network/StarAndFollowSupportRepo) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/StarAndFollowSupportRepo)
 
 ---
 
@@ -535,7 +674,7 @@ The Task Tracker is to track the Koii Tasks and provide it to the data team for 
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/task-tracker) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/task-tracker)
 
 ---
 
@@ -550,7 +689,7 @@ The Task Middle Server Template is a template for a middle server that acts as a
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/task-middle-server-template) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/task-middle-server-template)
 
 ---
 
@@ -562,7 +701,7 @@ The Task Examples is a collection of JavaScript code examples for various tasks 
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/task-examples) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/task-examples)
 
 ---
 
@@ -576,7 +715,7 @@ This repository contains a JavaScript script for migrating tokens in the KPL pla
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/kpl-token-migration-script) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/kpl-token-migration-script)
 
 ---
 
@@ -590,7 +729,7 @@ The KPL Helper designed to streamline and simplify the process of working with K
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/kpl-helper) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/kpl-helper)
 
 ---
 
@@ -603,7 +742,7 @@ Decentralized AI Task
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/Koii-AI-Coach) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/Koii-AI-Coach)
 
 ---
 
@@ -617,7 +756,7 @@ The K2 Web3.js is a TypeScript-based JavaScript SDK that enables developers to i
 
 **Technologies**: `TypeScript` `JavaScript` `Decentralization`
 
-**Links**: [Repository](https://github.com/koii-network/k2-web3.js) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/k2-web3.js)
 
 ---
 
@@ -632,7 +771,7 @@ The K2 Metadata CLI is a command-line tool for managing and manipulating metadat
 
 **Technologies**: `JavaScript`
 
-**Links**: [Repository](https://github.com/koii-network/k2-metadata-cli) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/koii-network/k2-metadata-cli)
 
 ---
 
@@ -646,7 +785,7 @@ This GitHub repository contains a tutorial for beginners in web development focu
 
 **Technologies**: `Angular` `CSS`
 
-**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial4) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial4)
 
 ---
 
@@ -660,7 +799,7 @@ This GitHub repository contains a tutorial for CSCI-4177-5709 focusing on JavaSc
 
 **Technologies**: `Angular` `CSS`
 
-**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial5) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial5)
 
 ---
 
@@ -674,7 +813,7 @@ This GitHub repository contains a tutorial for Assignment 1 in the CSCI-4177-570
 
 **Technologies**: `Angular` `CSS`
 
-**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial2_Assignment1) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial2_Assignment1)
 
 ---
 
@@ -688,7 +827,7 @@ This repository contains code for a tutorial on JavaScript development, specific
 
 **Technologies**: `Angular` `CSS`
 
-**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial7) • [Live Demo](undefined)
+**Links**: [Repository](https://github.com/HermanL02/CSCI-4177-5709_Tutorial7)
 
 ---
 
@@ -758,18 +897,6 @@ LibreChat E2EE Electron is a secure messaging Electron application built with Ty
 
 ---
 
-### Shenzhen Health Station Auto Reserve
-
-The Shenzhen Health Station Auto Reserve is designed for automating reservations at Shenzhen Health Station.
-
-- Automates reservation process at Shenzhen Health Station
-
-**Technologies**: `JavaScript` `Python` `Selenium` `Web Scraping`
-
-**Links**: [Repository](https://github.com/HermanL02/ShenzhenHealthStation-AutoReserve)
-
----
-
 ### CityUHK Used Car Price Analysis
 
 CityUHK Used Car Price Analysis is a collaborative project involving Lukas, @MiGpartsScalper, @BIGEYE0v0, and @NiceHim to analyze used car prices using Jupyter Notebook.
@@ -811,20 +938,6 @@ Tool Filename Special Char Deleter is an open source Python tool designed to cle
 
 ---
 
-### ALM Group HR Management
-
-ALM Group HR Management is a Wechat Mini program developed for ALM Construction Group Limited to manage their human resources efficiently.
-
-- Developed using JavaScript language
-- Designed specifically for Wechat platform
-- Focuses on human resource management for ALM Construction Group Limited
-
-**Technologies**: `JavaScript` `Wechat Mini Program`
-
-**Links**: [Repository](https://github.com/HermanL02/ALM-Group-HR-Management)
-
----
-
 ### ALM Group Partnership DB
 
 ALM Group Partnership DB is a JavaScript database repository created in 2023.
@@ -836,20 +949,6 @@ ALM Group Partnership DB is a JavaScript database repository created in 2023.
 **Technologies**: `JavaScript` `Wechat Mini Program`
 
 **Links**: [Repository](https://github.com/HermanL02/ALM-Group-Partnership-DB)
-
----
-
-### Nova Scotia Power Outage Tracker
-
-Nova Scotia Power Outage Tracker is a Python-based tool designed to track and monitor power outages in Nova Scotia.
-
-- Utilizes Python for efficient outage tracking
-- Provides real-time updates on power outages in Nova Scotia
-- Helps users stay informed and prepared during power disruptions
-
-**Technologies**: `Python`
-
-**Links**: [Repository](https://github.com/HermanL02/NovaScotiaPower-Outage-Tracker)
 
 ---
 
@@ -913,4 +1012,4 @@ The HuffmanCode repository showcases a Java implementation of Huffman Tree and H
 
 ---
 
-*This README was automatically generated from YAML configuration files on 12/9/2025*
+*Generated from the content files of [my website](https://github.com/HermanL02/Portfolio-site).*
