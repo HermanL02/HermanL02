@@ -20,20 +20,20 @@ Software Engineer in travel & hospitality, finance and health. Full stack end to
 <!--START_SECTION:waka-->
 
 ```txt
-Total: 1928 hrs 13 mins
+Total: 1928 hrs 47 mins
 
 💬 Languages
-Typescript   716 hrs 9 mins  █████████░░░░░░░░░░░░░░░░   37.1 %
-Markdown    354 hrs 18 mins  █████░░░░░░░░░░░░░░░░░░░░   18.4 %
+Typescript  716 hrs 26 mins  █████████░░░░░░░░░░░░░░░░   37.2 %
+Markdown    354 hrs 27 mins  █████░░░░░░░░░░░░░░░░░░░░   18.4 %
 TSX          174 hrs 7 mins  ██░░░░░░░░░░░░░░░░░░░░░░░    9.0 %
 Bash         69 hrs 34 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    3.6 %
-Javascript   42 hrs 40 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
-Python       40 hrs 12 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.1 %
+Javascript   42 hrs 41 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
+Python       40 hrs 18 mins  █░░░░░░░░░░░░░░░░░░░░░░░░    2.1 %
 
 🛠️ Editors
-Claude code  1393 hrs 24 mins  ██████████████████░░░░░░░   72.3 %
+Claude code  1393 hrs 24 mins  ██████████████████░░░░░░░   72.2 %
 Cursor        313 hrs 19 mins  ████░░░░░░░░░░░░░░░░░░░░░   16.2 %
-Claude        213 hrs 12 mins  ███░░░░░░░░░░░░░░░░░░░░░░   11.1 %
+Claude        213 hrs 46 mins  ███░░░░░░░░░░░░░░░░░░░░░░   11.1 %
 Zcode           7 hrs 57 mins  ░░░░░░░░░░░░░░░░░░░░░░░░░    0.4 %
 ```
 
